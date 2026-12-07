@@ -6,7 +6,8 @@ Official website for IRON CLOUD MC — a Java and Bedrock Minecraft server built
 
 | File | What it is |
 |---|---|
-| `index.html` | Homepage: hero, stats, benefits, how it works, team, FAQ, final CTA |
+| `index.html` | Homepage landing page (self-contained themeable template; reads `config.json` at runtime) |
+| `config.json` | Server details for the homepage template — server name, IP, Bedrock port, Discord link, logo, accent colour. Placeholder values as attached; fill in before deploying |
 | `store.html` | Storefront landing page |
 | `ranks.html` | Rank packages (Hero → IMMORTAL) |
 | `coins.html` | In-game coin packages |
